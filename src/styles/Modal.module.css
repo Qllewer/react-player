@@ -1,0 +1,22 @@
+.container {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 25vh 0;
+}
+
+.playButtonContainer {
+	width: 300px;
+	height: 150px;
+	border: 2px solid #8585ff;
+	border-radius: 5px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.playIcon {
+	font-size: 50px;
+	color: #8585ff;
+	cursor: pointer;
+}
